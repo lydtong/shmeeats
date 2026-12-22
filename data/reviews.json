@@ -242,6 +242,52 @@
     }
    ],
    "created": 1793658160166
+  },
+  {
+   "id": "rmxz69kkv9fin",
+   "name": "Sampan",
+   "address": "124 S 13th St, Philadelphia, PA",
+   "place": "Philadelphia, PA",
+   "state": "PA",
+   "lat": 39.95272,
+   "lng": -75.16353,
+   "ate": "Pork Potstickers \n- soy, sesame, scallion\n\nKung Pao Chicken Wing\n- celery, basil, peanut\n\nVietnamese Spring Roll\n- mushroom, cabbage, lime sauce\n\nCrab Rangoon\n- caramelized onion, sweet + sour\n\nKobe Slider\n- swiss, yakitori, brioche\n\nCrispy Pork Belly Bao\n- pork belly, shallot, mint\n\nCrispy Chicken Bao\n*Not the same as the current menu item\n- pickle and ranch\n\nPork Banh Mi\n- Berkshire Belly, Carrot, Cucumber\n\nCrispy Brussels Sprouts\n- Puffed Rice, Soy Caramel, Chili Jam\n\nKim Chee Fried Rice\n- Shrimp, Shallot, Poached Egg\n\nKorean BBQ Beef Satay\n- Short Rib, Kim Chee, Ginger\n\nSushi Ice Cream",
+   "with": "mani, ellis, chiara, and lydia",
+   "cuisines": [
+    "pan-asian"
+   ],
+   "occasions": [
+    "happy hour",
+    "dinner",
+    "date night"
+   ],
+   "score": 8.5,
+   "notes": "I've been a handful of times and it's consistently good. I keep coming back for the happy hour!! \n\nFavorites\n1. Korean BBQ Beef Satay\n2. Crispy Pork Belly Bao\n3. Vietnamese Spring Roll\n\nHighly recommend the sushi ice cream!\n\n- The brussels sprouts were good but too salty at the end\n- The kung pao chicken wing and pork banh mi was also too salty",
+   "date": "2026-12-17",
+   "by": "mimi",
+   "photos": [
+    {
+     "id": "rmxz69kkv9fin-mxz69kkv0",
+     "caption": "Banh Mi, Satay, and Brussels"
+    },
+    {
+     "id": "rmxz69kkv9fin-mxz69qmu1",
+     "caption": "Kung Pao Wings"
+    },
+    {
+     "id": "rmxz69kkv9fin-mxz69t302",
+     "caption": "Sushi Ice Cream"
+    },
+    {
+     "id": "rmxz69kkv9fin-mxz69w8r3",
+     "caption": "Crispy Pork Belly Bao"
+    },
+    {
+     "id": "rmxz69kkv9fin-mxz6a0vw4",
+     "caption": "Kim Chee Fried Rice and Pork Potstickers"
+    }
+   ],
+   "created": 1797972292907
   }
  ]
 }
